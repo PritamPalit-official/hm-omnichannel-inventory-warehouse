@@ -1,0 +1,148 @@
+{
+  "source_mode": "synthetic_seed_42",
+  "dataset": {
+    "total_transactions": 300000,
+    "active_skus": 3500,
+    "active_customers": 18000,
+    "postal_code_hubs": 450,
+    "store_transactions": 163714,
+    "online_transactions": 136286,
+    "store_share_pct": 54.57,
+    "online_share_pct": 45.43,
+    "total_revenue_usd": 10234385.35,
+    "avg_unit_price_usd": 34.11,
+    "min_date": "2023-01-01",
+    "max_date": "2024-12-31",
+    "active_months": 24
+  },
+  "compression_benchmark": {
+    "overall_csv_bytes": 15319868,
+    "overall_parquet_zstd_bytes": 2403815,
+    "overall_csv_mb": 14.61,
+    "overall_parquet_zstd_mb": 2.292,
+    "overall_savings_pct": 84.31,
+    "overall_compression_ratio_x": 6.37,
+    "tables": [
+      {
+        "table_name": "transactions",
+        "row_count": 300000,
+        "csv_bytes": 14055739,
+        "parquet_zstd_bytes": 2206751,
+        "csv_mb": 13.405,
+        "parquet_zstd_mb": 2.105,
+        "compression_savings_pct": 84.3,
+        "compression_ratio_x": 6.37
+      },
+      {
+        "table_name": "articles",
+        "row_count": 3500,
+        "csv_bytes": 424398,
+        "parquet_zstd_bytes": 37186,
+        "csv_mb": 0.405,
+        "parquet_zstd_mb": 0.035,
+        "compression_savings_pct": 91.24,
+        "compression_ratio_x": 11.41
+      },
+      {
+        "table_name": "customers",
+        "row_count": 18000,
+        "csv_bytes": 839731,
+        "parquet_zstd_bytes": 159878,
+        "csv_mb": 0.801,
+        "parquet_zstd_mb": 0.152,
+        "compression_savings_pct": 80.96,
+        "compression_ratio_x": 5.25
+      },
+      {
+        "table_name": "TOTAL",
+        "row_count": 321500,
+        "csv_bytes": 15319868,
+        "parquet_zstd_bytes": 2403815,
+        "csv_mb": 14.61,
+        "parquet_zstd_mb": 2.292,
+        "compression_savings_pct": 84.31,
+        "compression_ratio_x": 6.37
+      }
+    ]
+  },
+  "promo_cannibalization": {
+    "promo_events": 57,
+    "promo_hubs": 42,
+    "avg_online_lift_pct": 116.16,
+    "avg_store_change_pct": -10.19,
+    "avg_cannibalization_ratio": 0.2017,
+    "total_online_unit_lift_15d": 1091.29,
+    "total_store_unit_delta_15d": -158.43,
+    "total_net_omnichannel_unit_delta": 932.89,
+    "high_cannibalization_events": 25,
+    "moderate_cannibalization_events": 11,
+    "neutral_halo_events": 21,
+    "cannibalized_events_count": 36,
+    "cannibalized_avg_store_drop_pct": -24.99,
+    "cannibalized_avg_ratio": 0.3182
+  },
+  "sku_velocity": {
+    "total_skus_classified": 3500,
+    "total_at_risk_inventory_units": 46610,
+    "total_markdown_exposure_usd": 730238.24,
+    "classes": {
+      "Long-Tail Markdown Candidates": {
+        "sku_count": 1303,
+        "total_units": 61112,
+        "total_revenue_usd": 2333808.09,
+        "avg_velocity_decay_pct": 92.92,
+        "avg_peak_28d_units": 21.92,
+        "avg_recent_28d_units": 0.83,
+        "at_risk_inventory_units": 39687,
+        "markdown_exposure_usd": 660349.29
+      },
+      "Fast-Turn Core": {
+        "sku_count": 1146,
+        "total_units": 160310,
+        "total_revenue_usd": 4742386.88,
+        "avg_velocity_decay_pct": 54.39,
+        "avg_peak_28d_units": 12.94,
+        "avg_recent_28d_units": 5.83,
+        "at_risk_inventory_units": 796,
+        "markdown_exposure_usd": 3523.54
+      },
+      "Seasonal Peak": {
+        "sku_count": 1051,
+        "total_units": 78578,
+        "total_revenue_usd": 3158190.38,
+        "avg_velocity_decay_pct": 64.46,
+        "avg_peak_28d_units": 18.03,
+        "avg_recent_28d_units": 5.41,
+        "at_risk_inventory_units": 6127,
+        "markdown_exposure_usd": 66365.41
+      }
+    }
+  },
+  "top_garment_groups": [
+    {
+      "garment_group_name": "Outerwear",
+      "total_units": 20810,
+      "total_revenue_usd": 1703472.86
+    },
+    {
+      "garment_group_name": "Trousers",
+      "total_units": 26936,
+      "total_revenue_usd": 1088585.53
+    },
+    {
+      "garment_group_name": "Knitwear",
+      "total_units": 21375,
+      "total_revenue_usd": 965391.18
+    },
+    {
+      "garment_group_name": "Dresses Ladies",
+      "total_units": 15659,
+      "total_revenue_usd": 795201.04
+    },
+    {
+      "garment_group_name": "Shirts",
+      "total_units": 21879,
+      "total_revenue_usd": 769022.52
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Raw, Parquet, and exported warehouse data (reproducible via python -m hmkit.pipeline)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.marker
+data/parquet/*.parquet
+data/export/*.csv
+data/*.duckdb
+data/*.duckdb.wal
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
