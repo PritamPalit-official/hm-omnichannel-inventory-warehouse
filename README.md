@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/PritamPalit-official/hm-omnichannel-inventory-warehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/PritamPalit-official/hm-omnichannel-inventory-warehouse/actions/workflows/ci.yml)
 
+**Live Streamlit App:** [https://pritampalit-official-hm-omnichannel-inventory-wareho-app-m9sa3r.streamlit.app/](https://pritampalit-official-hm-omnichannel-inventory-wareho-app-m9sa3r.streamlit.app/)
+
 End-to-end **ZSTD-compressed Parquet + DuckDB & BigQuery warehouse** quantifying **14-day postal-code online promo cannibalization** and **rolling 28-day SKU sell-through & dead-stock markdown exposure** across **300,000 omnichannel H&M fashion transactions**, **3,500 active SKUs**, and **18,000 customers across 450 postal-code hubs** (`24` months: `2023-01-01` to `2024-12-31`).
 
 ---
